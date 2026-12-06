@@ -1,0 +1,13 @@
+import type { ArtKind } from '../data'
+/** Original vector illustrations. Swap for photos via the `image` field in data.ts. */
+export default function Art({ kind, className = '' }: { kind: ArtKind; className?: string }) {
+  const body = {
+    washer: <><rect x="50" y="20" width="100" height="130" rx="14" fill="#fff" stroke="#123B66" strokeWidth="4" /><rect x="62" y="32" width="40" height="10" rx="5" fill="#1688E8" /><circle cx="130" cy="37" r="5" fill="#FF8A30" /><circle cx="100" cy="95" r="36" fill="#E3F1FD" stroke="#123B66" strokeWidth="4" /><path d="M72 98c10-10 18 10 28 0s18 10 28 0" stroke="#1688E8" strokeWidth="5" fill="none" strokeLinecap="round" /></>,
+    fridge: <><rect x="55" y="14" width="90" height="142" rx="14" fill="#fff" stroke="#123B66" strokeWidth="4" /><path d="M55 70h90" stroke="#123B66" strokeWidth="4" /><rect x="68" y="34" width="6" height="22" rx="3" fill="#1688E8" /><rect x="68" y="88" width="6" height="40" rx="3" fill="#1688E8" /><circle cx="118" cy="40" r="6" fill="#FF8A30" /></>,
+    ro: <><rect x="55" y="20" width="90" height="125" rx="20" fill="#fff" stroke="#123B66" strokeWidth="4" /><rect x="68" y="34" width="64" height="48" rx="10" fill="#E3F1FD" /><path d="M100 42c10 14 14 20 0 30-14-10-10-16 0-30z" fill="#1688E8" /><rect x="84" y="108" width="32" height="10" rx="5" fill="#123B66" /><path d="M100 118v14" stroke="#FF8A30" strokeWidth="5" strokeLinecap="round" /></>,
+    microwave: <><rect x="26" y="42" width="148" height="96" rx="14" fill="#fff" stroke="#123B66" strokeWidth="4" /><rect x="38" y="54" width="86" height="72" rx="8" fill="#E3F1FD" stroke="#123B66" strokeWidth="3" /><circle cx="148" cy="70" r="8" fill="#FF8A30" /><circle cx="148" cy="98" r="8" fill="#1688E8" /><rect x="138" y="114" width="20" height="8" rx="4" fill="#123B66" /></>,
+    cctv: <><rect x="40" y="46" width="104" height="48" rx="14" fill="#fff" stroke="#123B66" strokeWidth="4" transform="rotate(-12 92 70)" /><circle cx="138" cy="62" r="13" fill="#1688E8" stroke="#123B66" strokeWidth="4" /><circle cx="138" cy="62" r="4" fill="#FF8A30" /><path d="M60 110l24-14M72 118h26" stroke="#123B66" strokeWidth="6" strokeLinecap="round" /></>,
+    sales: <><rect x="40" y="60" width="120" height="88" rx="14" fill="#fff" stroke="#123B66" strokeWidth="4" /><path d="M70 60c0-22 60-22 60 0" stroke="#123B66" strokeWidth="5" fill="none" /><rect x="64" y="84" width="34" height="34" rx="6" fill="#E3F1FD" /><circle cx="130" cy="101" r="17" fill="#FF8A30" /><path d="M122 101l6 6 11-12" stroke="#fff" strokeWidth="4" fill="none" strokeLinecap="round" strokeLinejoin="round" /></>,
+  }[kind]
+  return <svg viewBox="0 0 200 170" className={className} role="img" aria-hidden="true">{body}</svg>
+}
